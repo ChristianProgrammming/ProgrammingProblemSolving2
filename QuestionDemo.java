@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 /**
- This program shows a simple quiz with one question
+ This program shows a simple quiz with one question and a wrong answer.
  */
 public class QuestionDemo
 {
@@ -11,7 +11,7 @@ public class QuestionDemo
 
     Question q = new Question();
     q.setText("Who was the inventor of Java?");
-    q.setAnswer("James Gosling");
+    q.setAnswer("James Goslings sMother");
 
     q.display();
     System.out.print("Your answer: ");
